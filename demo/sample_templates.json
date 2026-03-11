@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Consultation Summary",
+    "category": "memo",
+    "content": "Consultation summary for {{client_name}} regarding case {{case_number}}.\n\nMatter: {{case_title}}\nDate: {{today}}\nPrepared by: {{lawyer_name}}\n\nNotes:\n{{notes}}"
+  },
+  {
+    "name": "Formal Request Letter",
+    "category": "letter",
+    "content": "Dear Sir or Madam,\n\nI am writing on behalf of {{client_name}} in relation to case {{case_number}}: {{case_title}}.\n\nPlease review the matter and provide a response at your earliest convenience.\n\nSincerely,\n{{lawyer_name}}"
+  }
+]

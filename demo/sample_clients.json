@@ -1,0 +1,18 @@
+[
+  {
+    "full_name": "Anatolii Semenovych",
+    "email": "anatolii@example.com",
+    "phone": "+49 111 111111",
+    "address": "Berlin, Germany",
+    "company_name": "Semenov Legal Consulting",
+    "notes": "Independent legal professional"
+  },
+  {
+    "full_name": "Olena Koval",
+    "email": "olena@example.com",
+    "phone": "+49 222 222222",
+    "address": "Warsaw, Poland",
+    "company_name": "Koval Advisory",
+    "notes": "Cross-border consulting client"
+  }
+]

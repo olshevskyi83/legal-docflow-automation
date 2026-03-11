@@ -1,0 +1,16 @@
+[
+  {
+    "client_id": 1,
+    "title": "Contract Review",
+    "case_number": "LD-2026-001",
+    "status": "open",
+    "description": "Service agreement review and revision"
+  },
+  {
+    "client_id": 2,
+    "title": "Data Request Letter",
+    "case_number": "LD-2026-002",
+    "status": "draft",
+    "description": "Preparation of a formal request letter"
+  }
+]
